@@ -1,6 +1,7 @@
 ### General Overview
 ## UI & First Setup
 ![FirstScreen](https://dl.dropboxusercontent.com/s/kxvwxmya7cnrdwg/FirstScreen.png)
+
 This is how the Tool will look, when you first start it
 
 In order to use it, you need to set two paths:
