@@ -1,4 +1,4 @@
-### General Overview
+# General Overview
 ## UI & First Setup
 ![FirstScreen](https://dl.dropboxusercontent.com/s/kxvwxmya7cnrdwg/FirstScreen.png)
 
@@ -24,23 +24,23 @@ In square brackets is the file name, of coure ending in .tsw2liv
 
 ## Buttons
 
-# Backup
+### Backup
 This creates a direct 1:1 copy of the current game liveries file, allowing you to select, where to save it.
 
-# Restore
+### Restore
 Allows you to restore the game liveries file from a previously created Backup (*.tsw2bak)
 
-# Import
+### Import
 First, select a livery in the library and an empty slot in the game liveries. Clicking this button will import the livery into the game liveries
 
-# Export
+### Export
 This exports the currently selected game livery into the library
 
-# Delete
+### Delete
 Deletes the currently selected game livery
 
-# Save
+### Save
 All Changes to the game liveries are only made locally, in order to apply them, you click on this button
 
-# Reset
+### Reset
 Discards all changes made to the game liveries since the last save and reloads the game liveries
