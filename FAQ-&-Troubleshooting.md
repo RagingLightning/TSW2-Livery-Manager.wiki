@@ -1,0 +1,2 @@
+### Q: I have selected the right Trainsimworld2 folder, but the Tool was unable to load the game liveries
+A: The livery file is only created once the first livery is added into the game, so create a livery in-game, even without designing it at all and it works.
