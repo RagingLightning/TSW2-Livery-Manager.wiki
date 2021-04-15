@@ -1,3 +1,5 @@
+**To use command line options, you Shift+Right click on some empty space in the explorer window of the folder where TSW2LM.exe is, select either "Open Command Prompt here" or "Open Powershell here" and type in ".\TSW2LM.exe" followed by the options**
+
 Here is an overview of all available command line options
 
 ## -help / -?
