@@ -8,6 +8,9 @@ Shows an overwiew of all command line options, just like this wiki
 ## -reset
 Resets all settings to their default, in case you messed something up
 
+## -debug
+Enables more detailed debug logging useful for error-tracking. It will create an additional log file TSW2LM_debug.log in the current working directory
+
 ## -noUpdate <true|false>
 Toggle automatic update check on startup
 
