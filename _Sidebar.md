@@ -1,2 +1,2 @@
-[English](#english)\\
+[English](#english)  
 [Deutsch / German](#german)
