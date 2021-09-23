@@ -6,7 +6,10 @@ This is how the Tool will look, when you first start it
 
 In order to use it, you need to set two paths:
 - Set Lib Dir: this sets the **Library Folder**, a Folder where all the individual liveries (*.tsw2liv) and Backups of all liveries (*.tsw2bak) will be. For now create an empty folder and select it.
-- Set Game Dir: this is the location where the game stores all the liveries. Usually TSW2 data resides in **Documents\MyGames\TrainSimWorld2**. Select the TrainSimWorld2 folder.
+- Set Game Dir: this is the location where the game stores all the liveries. Usually TSW2 data resides in:
+   Stram: **Documents\MyGames\TrainSimWorld2**
+   Epic: **Documents\MyGames\TrainSimWorld2EGS**
+   Windows Store: **Documents\MyGames\TrainSimWorld2WGDK** (the correct location will be determined automatically)
 
 The Tool will create a file called **TSW2LM.cfg** next to it in order to save these paths, so you don't have to set them manually each time. Of course they can be changed later by clicking on the buttons again.
 
@@ -60,7 +63,10 @@ Um das Tool nutzen zu können, müssen zwei Ordnerpfade festgelegt werden:
 
 ### der Spielordner
 - In diesem Ordner speichert das Spiel viele Daten, darunter auch die Lackierungen.
-- Hierbei handelt es sich **nicht um das Installationsverzeichnis**, sondern um einen Ordner der üblicherweise unter **Eigene Dokumente\MyGames\TrainSimWorld2** zu finden ist.
+- Hierbei handelt es sich um folgende Ordner:
+   Steam: **Documents\MyGames\TrainSimWorld2**
+   Epic: **Documents\MyGames\TrainSimWorld2EGS**
+   Windows Store: **Documents\MyGames\TrainSimWorld2WGDK** (der tatsächliche Ordner wird automatisch bestimmt)
 - Seit Version 0.0.3 versucht das Tool, diesen Ordner selbst zu finden, falls dies nicht funktioniert, lässt sich der Ordner über die Schaltfläche `Set Game Dir` festlegen.
 
 Das Tool wird nun eine Konfigurationsdatei `TSW2LM.cfg` im eigenen Ordner erstellen, in welcher diese Pfade (und andere Einstellungen) gespeichert werden. Sollte das Programm nicht ordentlich funktionieren, kann es helfen, diese Datei zu löschen.
