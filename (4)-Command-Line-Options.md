@@ -32,6 +32,8 @@ From testing it became obvious, that 255 seems to be a hard limit in-game, so <c
 # German
 **Um diese Optionen zu nutzen, auf einen leeren Bereich im Explorer-Fenster des Ordners, in dem sich die TSW2LM.exe befindet mit der rechten Maustaste bei gedrückter Umschalt/Shift-Taste klicken. Im Kontextmenü "Eingabeaufforderung/Powershell hier öffnen" auswählen. In dem Fenster ".\TSW2LM.exe" gefolgt von den Optionen eingeben und Enter drücken**
 
+Beispiel in der Powershell: `PS C:\...\TSW2LM_v0.5.0> .\TSW2LM.exe -maxGameLiveries 30`
+
 Eine Übersicht über alle verfügbaren Optionen:
 
 ## -help / -?
